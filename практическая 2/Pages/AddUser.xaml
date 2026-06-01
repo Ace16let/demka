@@ -1,0 +1,65 @@
+﻿<Page x:Class="практическая_2.Pages.AddUser"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:практическая_2.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="AddUser">
+
+    <Grid Background="White">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <StackPanel Grid.Column="0" VerticalAlignment="Center" HorizontalAlignment="Center" MinWidth="200">
+            <TextBlock Text="Логин"/>
+            <TextBox x:Name="LoginTxb"/>
+
+            <TextBlock Text="Пароль"/>
+            <TextBox x:Name="PasswordTxb"/>
+
+            <TextBlock Text="Имя"/>
+            <TextBox x:Name="NameTxb"/>
+
+            <TextBlock Text="Фамилия"/>
+            <TextBox x:Name="SecondNameTxb"/>
+
+            <TextBlock Text="Отчество"/>
+            <TextBox x:Name="ThirdNameTxb"/>
+
+            <TextBlock Text="Дата рождения"/>
+            <DatePicker SelectedDateFormat="Short" x:Name="DateBrithPicker"/>
+
+            
+
+            <TextBlock Text="Баланс"/>
+            <TextBox x:Name="Balance"/>
+
+            
+
+            <TextBlock Text="Описание"/>
+            <TextBox x:Name="DescriptionTxb"/>
+
+            <TextBlock Text="Доступ" Margin="0 5 0 0"/>
+            <ComboBox x:Name="CmbRole" Margin="0 0 0 5" DisplayMemberPath="Title"/>
+
+            <Button Content="Сохранить" Click="Save_Btn_Click"/>
+            <Button Content="Назад"  Margin="0 5 0 0" Click="Back_Btn_Click"/>
+        </StackPanel>
+        <StackPanel Grid.Column="1" Margin="50" VerticalAlignment="Top" HorizontalAlignment="Center" MinWidth="200">
+            <TextBlock Text="Серия"/>
+            <TextBox x:Name="Seria"/>
+
+            <TextBlock Text="Номер"/>
+            <TextBox x:Name="Nomer"/>
+
+            <TextBlock Text="ИНН"/>
+            <TextBox x:Name="Inn"/>
+
+            <TextBlock Text="СНИЛС"/>
+            <TextBox x:Name="Snils"/>
+        </StackPanel>
+    </Grid>
+</Page>

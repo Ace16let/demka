@@ -1,0 +1,102 @@
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\bin\Debug\практическая 2.exe.config
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\bin\Debug\практическая 2.exe
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\bin\Debug\практическая 2.pdb
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\bin\Debug\EntityFramework.dll
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\bin\Debug\EntityFramework.xml
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\практическая 2.csproj.AssemblyReference.cache
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\MainWindow.g.cs
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\Pages\AdminPages.g.cs
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\Pages\SignInPage.g.cs
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\Pages\WelcomePage.g.cs
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\App.g.cs
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\практическая 2_Content.g.cs
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\практическая 2_MarkupCompile.cache
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\практическая 2_MarkupCompile.lref
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\MainWindow.baml
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\Pages\AdminPages.baml
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\Pages\SignInPage.baml
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\Pages\WelcomePage.baml
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\практическая 2.g.resources
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\практическая_2.Properties.Resources.resources
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\практическая 2.csproj.GenerateResource.cache
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\практическая 2.csproj.CoreCompileInputs.cache
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\________.63F304D2.Up2Date
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\практическая 2.exe
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\практическая 2.pdb
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\Pages\AddUser.g.cs
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\Pages\AddUser.baml
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\Pages\WorkPage.g.cs
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\Pages\WorkPage.baml
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\практическая 2.csproj.AssemblyReference.cache
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\MainWindow.g.cs
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\Pages\AddUser.g.cs
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\Pages\AdminPages.g.cs
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\Pages\SignInPage.g.cs
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\Pages\WelcomePage.g.cs
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\Pages\WorkPage.g.cs
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\App.g.cs
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\практическая 2_Content.g.cs
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\практическая 2_MarkupCompile.cache
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\практическая 2_MarkupCompile.lref
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\практическая 2.exe
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\практическая 2.pdb
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\bin\Debug\практическая 2.exe.config
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\bin\Debug\практическая 2.exe
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\bin\Debug\практическая 2.pdb
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\bin\Debug\EntityFramework.dll
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\bin\Debug\EntityFramework.xml
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\MainWindow.baml
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\Pages\AddUser.baml
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\Pages\AdminPages.baml
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\Pages\SignInPage.baml
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\Pages\WelcomePage.baml
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\Pages\WorkPage.baml
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\практическая 2.g.resources
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\практическая_2.Properties.Resources.resources
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\практическая 2.csproj.GenerateResource.cache
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\практическая 2.csproj.CoreCompileInputs.cache
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\практическая 2.csproj.CopyComplete
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\Pages\UriAdmin.g.cs
+C:\Users\ace88\OneDrive\Рабочий стол\практическая 2\практическая 2\obj\Debug\Pages\UriAdmin.baml
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\Pages\UriAdmin.g.cs
+C:\Users\pl1248\Downloads\практическая 2\практическая 2\obj\Debug\Pages\UriAdmin.baml
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\практическая 2.csproj.AssemblyReference.cache
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\MainWindow.g.cs
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\Pages\AddUser.g.cs
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\Pages\AdminPages.g.cs
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\Pages\SignInPage.g.cs
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\Pages\UriAdmin.g.cs
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\Pages\WelcomePage.g.cs
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\Pages\WorkPage.g.cs
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\App.g.cs
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\практическая 2_Content.g.cs
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\практическая 2_MarkupCompile.cache
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\практическая 2_MarkupCompile.lref
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\практическая 2.exe
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\практическая 2.pdb
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\bin\Debug\практическая 2.exe.config
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\bin\Debug\практическая 2.exe
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\bin\Debug\практическая 2.pdb
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\bin\Debug\EntityFramework.dll
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\bin\Debug\EntityFramework.xml
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\bin\Debug\ru\EntityFramework.resources.dll
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\MainWindow.baml
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\Pages\AddUser.baml
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\Pages\AdminPages.baml
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\Pages\SignInPage.baml
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\Pages\UriAdmin.baml
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\Pages\WelcomePage.baml
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\Pages\WorkPage.baml
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\практическая 2.g.resources
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\практическая_2.Properties.Resources.resources
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\практическая 2.csproj.GenerateResource.cache
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\практическая 2.csproj.CoreCompileInputs.cache
+C:\Users\ace88\OneDrive\Рабочий стол\демка типо\практическая 2\практическая 2\obj\Debug\________.63F304D2.Up2Date
